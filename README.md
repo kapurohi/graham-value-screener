@@ -23,4 +23,4 @@
 
 ![Screen](screen.png)
 
-*Data from Yahoo Finance, pulled [date]. Built with Python, pandas, yfinance, matplotlib.*
+*Data from Yahoo Finance, pulled Dec 9, 2026. Built with Python, pandas, yfinance, matplotlib.*
