@@ -1,4 +1,4 @@
-# First Finance Win: Graham Value Screener
+# Graham Value Screener
 
 **Problem:** Which S&P 500 stocks pass Benjamin Graham's "defensive investor" rules (from *The Intelligent Investor*) today?
 
